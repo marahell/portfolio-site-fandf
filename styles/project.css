@@ -1,0 +1,134 @@
+.project-hero {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+.project-hero-left {
+  display: flex;
+  flex-direction: column;
+  width: 625px;
+}
+.hero-anders {
+  font-size: 64px;
+}
+.hero-study {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-size: 24px;
+  text-decoration: underline;
+}
+
+.project-hero-right {
+  width: 625px;
+  font-size: 20px;
+  line-height: 121%;
+}
+.project-hero-bigtext {
+  margin-top: 24px;
+  margin-bottom: 56px;
+}
+.project-hero-activities p {
+  color: #767676;
+  margin-bottom: 8px;
+}
+@media (max-width: 1279px) {
+  .project-hero {
+    flex-direction: column;
+  }
+  .project-hero-bigtext {
+    margin-top: 24px;
+  }
+}
+.project-pictures {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  border-bottom: 1px solid black;
+}
+.project-picture {
+  margin-bottom: 10px;
+}
+.project-one-picture img {
+  width: 100%;
+}
+.project-two-picture {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 12px;
+  max-width: 1250px;
+}
+.project-two-picture img {
+  width: 100%;
+}
+
+.other-projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.other-project {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 60px;
+}
+
+.other-projects-title {
+  display: flex;
+  width: 100%;
+  margin-top: 12px;
+  margin-bottom: 100px;
+}
+
+.other-projects-title p {
+  font-size: 64px;
+}
+
+.other-projects-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 12px;
+}
+
+.other-project-picture img {
+  width: 100%;
+}
+
+.other-project-picture {
+  cursor: pointer;
+  transition: opacity 150ms;
+}
+
+.other-project-picture:hover {
+  opacity: 0.8;
+}
+
+.see-other-project-button {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  cursor: pointer;
+  width: 120px;
+}
+
+.see-other-project-button:hover a {
+  color: #383838;
+  margin-right: 12px;
+}
+
+.see-other-project-button img {
+  width: 14px;
+  height: 12px;
+}
+
+.see-other-project-button a {
+  text-decoration: none;
+  color: #767676;
+  font-weight: 500;
+  margin: 0;
+  font-size: 16px;
+  margin-right: 3px;
+  transition: margin-right 300ms, color 300ms;
+}

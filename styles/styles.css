@@ -1,0 +1,327 @@
+* {
+  font-family: Instrument Sans, sans-serif;
+}
+
+a {
+  margin: 0;
+  font-weight: 500;
+  text-decoration: none;
+  color: black;
+}
+
+p {
+  margin: 0;
+  font-weight: 400;
+}
+body {
+  margin: 0;
+}
+
+.container {
+  padding: 0 15px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+}
+
+.nav {
+  background: white;
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 46px;
+  border-bottom: 1px solid black;
+  right: 15px;
+  left: 15px;
+  top: 0;
+  z-index: 2;
+}
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: 400;
+  margin-left: 50px;
+  transition: opacity 150ms;
+}
+.nav a:hover {
+  opacity: 0.7;
+}
+.logo a {
+  margin: 0;
+}
+.vectors {
+  display: flex;
+  padding: 10px 0;
+}
+
+.vectors img {
+  margin-right: 8px;
+}
+
+.hero p {
+  font-size: 64px;
+  max-width: 820px;
+  line-height: 110%;
+  padding: 25px 0;
+}
+.hero {
+  height: 370px;
+  border-bottom: 1px solid black;
+}
+
+.works {
+  display: flex;
+  flex-direction: column;
+  margin-top: 22px;
+  margin-bottom: 50px;
+}
+
+.our-work {
+  padding: 20px 15px;
+  height: 157px;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.work {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 42px;
+}
+
+.pictures {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.pictures-grid {
+  display: grid;
+  grid-template-columns: 462px 462px 258px;
+  column-gap: 10px;
+}
+
+.pictures-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work-info {
+  width: 1202px;
+  display: flex;
+}
+
+@media (max-width: 1279px) {
+  .pictures-grid {
+    grid-template-columns: 462px 258px;
+  }
+  .img3 {
+    display: none;
+  }
+  .work-info {
+    width: 730px;
+  }
+}
+
+.projecttext,
+.activity {
+  color: #767676;
+  font-size: 16px;
+  font-weight: 600;
+}
+.work-name {
+  display: flex;
+}
+
+.work-name-text p {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.work-name-text {
+  margin-left: 16px;
+  width: 286px;
+}
+
+.work-spacing {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.work-desc {
+  display: flex;
+  flex-direction: column;
+  width: 316px;
+}
+.work-desc p {
+  line-height: 110%;
+}
+
+.see-button,
+.about-button {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  cursor: pointer;
+}
+.see-button:hover a,
+.about-button:hover a {
+  color: #383838;
+  margin-right: 12px;
+}
+
+.see-button img,
+.about-button img {
+  width: 14px;
+  height: 12px;
+}
+
+.see-button a,
+.about-button a {
+  text-decoration: none;
+  color: #767676;
+  font-weight: 500;
+  margin: 0;
+  font-size: 16px;
+  margin-right: 3px;
+  transition: margin-right 300ms, color 300ms;
+}
+.about-button a {
+  font-size: 20px;
+  margin-right: 6px;
+}
+
+.about-button img {
+  width: 18px;
+  height: 22px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stats-title {
+  width: 633px;
+  height: 230px;
+}
+
+.stats-title p {
+  font-size: 30px;
+  width: 325px;
+}
+
+.stats-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  width: 617px;
+}
+
+.stat-count {
+  font-size: 105px;
+  margin-bottom: 12px;
+}
+
+.stat {
+  padding-bottom: 16px;
+  border-bottom: 1px solid black;
+}
+.stat-end {
+  padding-bottom: 30px;
+}
+
+.connect-us {
+  padding: 18px 0;
+  margin: 24px 0;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  margin-bottom: 60px;
+}
+
+.connect-us p {
+  font-size: 37px;
+}
+
+footer {
+  display: flex;
+  padding: 0 15px;
+  padding-top: 60px;
+  flex-direction: column;
+}
+
+.footer-sections {
+  display: flex;
+}
+
+footer p {
+  font-size: 20px;
+}
+
+.footer-logos {
+  width: 600px;
+}
+.footer-logos img {
+  width: 59px;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  margin-bottom: 120px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
+.footer-title {
+  margin-bottom: 20px;
+}
+
+.office-footer {
+  margin-bottom: 48px;
+}
+
+.footer-right {
+  display: flex;
+}
+
+.social-footer {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-link {
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.footer-logo {
+  width: 100%;
+}
+
+.footer-logo img {
+  width: 100%;
+}
+
+.email {
+  text-decoration: underline;
+  transition: opacity 300ms;
+  cursor: pointer;
+}
+
+.email:hover {
+  opacity: 0.7;
+}
